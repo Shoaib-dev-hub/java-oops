@@ -38,8 +38,8 @@ public class classes_objects {
 
      // In java, we cannot access the actual memory address of any object or variable.
      // int, float are primitive data types and they have default values as well.
-     // String is a class. When any class's object is not initialized it's by default null,meanewhile java doesn't allow to 
-     // interact with variables which are not initialized.
+     // String is not primitive. When any class's object is not initialized it's by default null(for non-primitives),
+     // meanewhile java doesn't allow to interact with variables which are not initialized.
 
      // interacting with instance variables.
      shoaib.roll=68;
@@ -76,7 +76,7 @@ class Student{
   }
 
   Student(){// now we need to write this as we have overloaded the constructor
-    // this can be used to call constructor as well
+    // "this" can be used to call another constructor as well
     // Internally: new Student(13,"default person",100.0f)
     this(13,"default person",100.0f);
   }
