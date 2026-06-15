@@ -54,6 +54,10 @@ public class classes_objects {
 
      Student one=new Student(); // one and two (referential variables) point to same object in the heap.
      Student two=one;
+
+     // Why new is not used for primitives:-In Java,primitive data types are not implemented as objects, which means they are 
+     // stored in stack memory.In python,there are no primitive data types, which means everything is heap there, that's why it is slow.
+     // i.e., a=10, 10 is an object in python. 
     } 
 }
 
