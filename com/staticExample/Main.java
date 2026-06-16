@@ -22,5 +22,31 @@ public class Main {
         // object and then calling it using that object.If this is not kept static, we won't be able to run our programs in
         // java as we need to create those objects in some main method, main will run then only objects will be created at 
         // runtime.
+
+        // greeting(); // we cannot call a non-static method inside a static method.
+        // greeting() being non-static depends on instances and main being static doesn't depend on instances.
+        fun(); // Main.fun() is more convenient.
+
+        Main obj=new Main();
+        obj.greeting();
+
+        obj.fun2();
+    }
+
+    static void fun(){
+        // greeting(); // Same story.
+        System.out.println("I am a static method/member of Main class");
+    }
+
+    void fun2(){
+        // This will be called by a static method(be it main->fun2 or main->fun->fun2) with the help of object of Main, so 
+        // if we will be having object at this point, this greeting below is called for that which is fine.
+        greeting();
+    }
+
+    void greeting(){
+        fun(); // static can be called from anywhere.
+        Main.fun(); // More convinient
+        System.out.println("I am a non static method of the class main");
     }
 }
